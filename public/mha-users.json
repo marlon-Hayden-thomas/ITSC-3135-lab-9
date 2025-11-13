@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Izuku Midoriya (Deku)",
+    "email": "deku@ua.edu"
+  },
+  {
+    "id": 2,
+    "name": "Shota Aizawa (Eraser Head)",
+    "email": "aizawa@ua.edu"
+  },
+  {
+    "id": 3,
+    "name": "Tenya Iida (Ingenium)",
+    "email": "iida@ua.edu"
+  },
+  {
+    "id": 4,
+    "name": "Shoto Todoroki",
+    "email": "todoroki@ua.edu"
+  },
+  {
+    "id": 5,
+    "name": "All Might",
+    "email": "allmight@ua.edu"
+  }
+]

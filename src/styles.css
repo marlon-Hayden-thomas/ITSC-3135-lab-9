@@ -1,0 +1,65 @@
+/* === MHA dynamic themes via data-theme on :root === */
+:root {
+  --bg:#f7fafc; --text:#0b1220; --card:#ffffff; --accent:#0b3d91; --accent-2:#ffcc00;
+  --muted:#4b5563; --border:#e5e7eb; --ring:rgba(11,61,145,.25);
+  --shadow:0 10px 20px rgba(11,61,145,.08); --chip:#0b3d91; --chipText:#ffffff;
+  --pattern:radial-gradient(circle at 10px 10px, rgba(255,204,0,.12) 2px, transparent 2px);
+}
+:root[data-theme="hero"]{--bg:#f7fafc;--text:#0b1220;--card:#fff;--accent:#0b3d91;--accent-2:#ffcc00;--muted:#4b5563;--border:#e5e7eb;--ring:rgba(11,61,145,.25);--shadow:0 10px 20px rgba(11,61,145,.08);--chip:#0b3d91;--chipText:#fff;--pattern:radial-gradient(circle at 10px 10px, rgba(255,204,0,.12) 2px, transparent 2px);}
+:root[data-theme="villain"]{--bg:#0a0612;--text:#e7eaf3;--card:#0f1424;--accent:#8b5cf6;--accent-2:#22d3ee;--muted:#a3a7b7;--border:#1f2642;--ring:rgba(139,92,246,.25);--shadow:0 12px 24px rgba(0,0,0,.35);--chip:#22d3ee;--chipText:#071018;--pattern:radial-gradient(circle at 10px 10px, rgba(139,92,246,.15) 2px, transparent 2px);}
+:root[data-theme="deku"]{--bg:#071a12;--text:#eafff3;--card:#0d2a1f;--accent:#23d18b;--accent-2:#7fffd4;--muted:#a0cbb9;--border:#174b38;--ring:rgba(35,209,139,.3);--shadow:0 12px 24px rgba(10,80,50,.35);--chip:#23d18b;--chipText:#002a1b;--pattern:radial-gradient(circle at 10px 10px, rgba(35,209,139,.15) 2px, transparent 2px);}
+:root[data-theme="bakugo"]{--bg:#1a0b06;--text:#fff5e6;--card:#2a1208;--accent:#ff7a00;--accent-2:#ffd166;--muted:#ffcfad;--border:#4a2a16;--ring:rgba(255,122,0,.35);--shadow:0 12px 24px rgba(130,50,0,.35);--chip:#ff7a00;--chipText:#2a0e00;--pattern:radial-gradient(circle at 10px 10px, rgba(255,122,0,.15) 2px, transparent 2px);}
+:root[data-theme="todoroki"]{--bg:#f2f7ff;--text:#10223a;--card:#fff;--accent:#1e90ff;--accent-2:#ff4444;--muted:#5b728f;--border:#d8e6ff;--ring:rgba(30,144,255,.25);--shadow:0 10px 20px rgba(16,34,58,.08);--chip:linear-gradient(90deg,#1e90ff 0%,#ff4444 100%);--chipText:#fff;--pattern:radial-gradient(circle at 10px 10px, rgba(30,144,255,.12) 2px, transparent 2px);}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";background:var(--bg);color:var(--text);background-image:var(--pattern);background-size:22px 22px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline wavy var(--accent-2);text-underline-offset:3px}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1rem;position:sticky;top:0;background:linear-gradient(0deg,var(--card),var(--card));border-bottom:4px solid var(--accent);box-shadow:var(--shadow);z-index:20}
+.brand{display:flex;align-items:center;gap:.75rem;font-weight:900;letter-spacing:.5px;text-transform:uppercase}
+.ua-shield{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--accent) 0 60%,var(--accent-2) 60% 100%);box-shadow:0 6px 12px rgba(0,0,0,.15),inset 0 0 0 3px rgba(255,255,255,.12)}
+.nav-links{display:flex;gap:1rem;align-items:center}
+select.theme-select{padding:.5rem .7rem;border-radius:.6rem;border:2px solid var(--border);background:var(--card);color:var(--text);font-weight:700}
+
+.btn{padding:.55rem .9rem;border-radius:.8rem;border:2px solid var(--accent);background:var(--card);color:var(--text);cursor:pointer;font-weight:700;box-shadow:var(--shadow)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+
+.hero-banner{margin:.75rem auto 0;padding:.85rem 1rem;border-radius:1rem;background:linear-gradient(90deg,var(--accent) 0%,var(--accent-2) 100%);color:#0a0a0a;font-weight:900;letter-spacing:.6px;text-transform:uppercase;display:inline-flex;gap:.5rem;align-items:center;box-shadow:0 12px 24px rgba(0,0,0,.15)}
+
+.post-card{background:var(--card);padding:1rem;border:2px solid var(--border);border-radius:1rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.post-card::after{content:"PLUS ULTRA";position:absolute;right:-30px;top:-12px;transform:rotate(25deg);font-weight:900;font-size:.8rem;letter-spacing:1px;color:rgba(0,0,0,.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.muted{color:var(--muted)}
+
+.field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.75rem}
+input,textarea{padding:.65rem .8rem;border-radius:.8rem;border:2px solid var(--border);background:transparent;color:var(--text);font-weight:600}
+textarea{min-height:120px;resize:vertical}
+input:focus-visible,textarea:focus-visible{outline:3px solid var(--ring)}
+
+.comment{padding:.8rem;border:2px solid var(--border);border-radius:.9rem;background:var(--card)}
+.stack{display:flex;flex-direction:column;gap:.85rem}
+.row{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
+.spacer{height:1rem}
+.badge{font-size:.73rem;padding:.28rem .6rem;border:2px solid var(--accent);border-radius:.6rem;background:var(--chip);color:var(--chipText);font-weight:900;text-transform:uppercase;letter-spacing:.6px}
+.chip-quirk{border-color:var(--accent-2);background:var(--accent-2);color:#111}
+
+h1,h2,h3{text-shadow:0 2px 0 rgba(0,0,0,.05);letter-spacing:.25px}
+h1{font-size:clamp(1.6rem,2.2vw,2.1rem)}
+h2{font-size:clamp(1.3rem,1.8vw,1.6rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+
+/* Powerup animation */
+@keyframes powerburst{0%{transform:scale(.6) translateY(12px);opacity:0}25%{opacity:.9}100%{transform:scale(1.2) translateY(-10px);opacity:0}}
+.powerup{position:fixed;inset:0;pointer-events:none;display:grid;place-items:center;z-index:50}
+.powerup .orb{width:14px;height:14px;border-radius:999px;background:var(--accent-2);box-shadow:0 0 24px var(--accent-2),0 0 48px var(--accent);animation:powerburst .9s ease-out forwards;mix-blend-mode:screen}
+.powerup .orb:nth-child(2){animation-delay:.05s}
+.powerup .orb:nth-child(3){animation-delay:.1s}
+.powerup .orb:nth-child(4){animation-delay:.15s}
+.powerup .orb:nth-child(5){animation-delay:.2s}
+
+@keyframes cardIn{from{transform:translateY(10px);opacity:0}to{transform:translateY(0);opacity:1}}
+.card-in{animation:cardIn .35s ease-out both}

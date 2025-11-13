@@ -1,0 +1,32 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "U.A. Sports Festival \u2014 1st Year Highlights",
+    "body": "Izuku Midoriya advanced to the quarterfinals using One For All with careful finger flicks. Shoto Todoroki defeated several opponents while refusing to use his fire side at first. Katsuki Bakugo won the tournament after a final against Todoroki."
+  },
+  {
+    "userId": 2,
+    "id": 2,
+    "title": "USJ Incident Report",
+    "body": "The League of Villains attacked the Unforeseen Simulation Joint targeting All Might. Class 1-A students were scattered; Midoriya, Tsuyu, and Mineta escaped the Flood Zone while All Might and pro heroes subdued the Nomu."
+  },
+  {
+    "userId": 3,
+    "id": 3,
+    "title": "Dorm Move-In at Heights Alliance",
+    "body": "After the Kamino incident, U.A. adopted a dorm system for student safety. Class 1\u2011A moved into Heights Alliance, enhancing security and fostering teamwork."
+  },
+  {
+    "userId": 4,
+    "id": 4,
+    "title": "Provisional Hero License Exam",
+    "body": "Most of Class 1\u2011A passed the Provisional License Exam, allowing supervised quirk use for rescue and combat. Bakugo and Todoroki failed the first time but later completed remedial training."
+  },
+  {
+    "userId": 5,
+    "id": 5,
+    "title": "Kamino Ward Battle \u2014 All Might vs All For One",
+    "body": "All Might defeated All For One using the last embers of One For All in Kamino Ward, retiring as the Symbol of Peace and inspiring a new generation of heroes."
+  }
+]
